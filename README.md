@@ -1,6 +1,4 @@
-<h1 align="center">Stuck on Shuffle: On Attribute-Objects<br>Binding in Vision-Language Models</h1>
-
-<h3 align="center">ICLR 2027</h3>
+<h1 align="center">Stuck on Shuffle: On Attribute-Objects<br>Binding in Vision-Language Models<br><sub>ICLR 2027</sub></h1>
 
 <p align="center">
   <a href="https://stuck-on-shuffle.github.io"><b>Project Page</b></a> &nbsp;|&nbsp;
