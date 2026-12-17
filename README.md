@@ -1,5 +1,7 @@
 <h1 align="center">Stuck on Shuffle: On Attribute-Objects<br>Binding in Vision-Language Models</h1>
 
+<h3 align="center">ICLR 2027</h3>
+
 <p align="center">
   <a href="https://stuck-on-shuffle.github.io"><b>Project Page</b></a> &nbsp;|&nbsp;
   <!-- TODO: add the arXiv link when available -->
